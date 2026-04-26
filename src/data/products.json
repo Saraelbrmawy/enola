@@ -1,0 +1,322 @@
+[
+  {
+    "id": 1,
+    "name": "Celeste Diamond Ring",
+    "category": "Rings",
+    "price": 3200,
+    "image": "/1.avif",
+    "badge": "New",
+    "desc": "A celestial-inspired diamond ring featuring a central brilliant-cut stone encircled by a constellation of pavé diamonds. Crafted in 18K white gold for a timeless, ethereal glow.",
+    "features": ["18K White Gold", "0.9ct Center Diamond", "Pavé Setting", "GIA Certified"]
+  },
+  {
+    "id": 2,
+    "name": "Aurore Solitaire Ring",
+    "category": "Rings",
+    "price": 2800,
+    "image": "/2.avif",
+    "badge": "Bestseller",
+    "desc": "Effortlessly elegant, the Aurore solitaire captures soft morning light in a cushion-cut diamond set atop a slender 18K yellow gold band. A declaration of refined simplicity.",
+    "features": ["18K Yellow Gold", "Cushion-Cut Diamond", "1.1ct Stone", "Certificate of Authenticity"]
+  },
+  {
+    "id": 3,
+    "name": "Ivy Emerald Ring",
+    "category": "Rings",
+    "price": 4100,
+    "image": "/3.avif",
+    "badge": "Exclusive",
+    "desc": "A rich Colombian emerald cradled in a delicate leaf-motif setting of 18K green gold. Nature's finest gemstone, reimagined for the modern woman.",
+    "features": ["Colombian Emerald 1.8ct", "18K Green Gold", "Leaf Motif Setting", "Handcrafted"]
+  },
+  {
+    "id": 4,
+    "name": "Noir Onyx Ring",
+    "category": "Rings",
+    "price": 1650,
+    "image": "/4.avif",
+    "badge": null,
+    "desc": "Boldly minimal — a polished black onyx stone set flush in a geometric 18K black rhodium band. For those who wear their confidence as jewelry.",
+    "features": ["Black Onyx", "18K Black Rhodium", "Geometric Band", "Unisex Design"]
+  },
+  {
+    "id": 5,
+    "name": "Rosée Pink Sapphire Ring",
+    "category": "Rings",
+    "price": 3750,
+    "image": "/5.avif",
+    "badge": "Popular",
+    "desc": "A vivid Sri Lankan pink sapphire at the heart of a diamond-shouldered band in 18K rose gold. Feminine, fierce, and utterly unforgettable.",
+    "features": ["Sri Lankan Pink Sapphire", "Diamond Shoulders", "18K Rose Gold", "GIA Certified"]
+  },
+  {
+    "id": 6,
+    "name": "Lumière Eternity Band",
+    "category": "Rings",
+    "price": 5200,
+    "image": "/6.avif",
+    "badge": "Luxury",
+    "desc": "An unbroken circle of round brilliant diamonds set in platinum — the Lumière band symbolizes infinite love and uncompromising quality.",
+    "features": ["Full Eternity Band", "Platinum Setting", "2.4ct Total Weight", "IGI Certified"]
+  },
+  {
+    "id": 7,
+    "name": "Velours Ruby Ring",
+    "category": "Rings",
+    "price": 6800,
+    "image": "/7.avif",
+    "badge": "Limited",
+    "desc": "A velvety Burmese ruby of exceptional depth, flanked by tapered baguette diamonds and set in 18K yellow gold. Only three pieces crafted worldwide.",
+    "features": ["Burmese Ruby 2.6ct", "Baguette Diamonds", "18K Yellow Gold", "No Heat Treatment"]
+  },
+  {
+    "id": 8,
+    "name": "Soleil Layered Necklace",
+    "category": "Necklaces",
+    "price": 1450,
+    "image": "/8.avif",
+    "badge": "New",
+    "desc": "Three delicate 18K gold chains, each at a different length, styled to flow naturally and catch the light with every movement. Effortless layered luxury.",
+    "features": ["18K Yellow Gold", "Triple Layer", "40 / 45 / 50cm", "Lobster Clasp"]
+  },
+  {
+    "id": 9,
+    "name": "Cascade Pearl Necklace",
+    "category": "Necklaces",
+    "price": 2100,
+    "image": "/9.avif",
+    "badge": "Bestseller",
+    "desc": "South Sea baroque pearls cascading from a fine 18K gold chain. Each pearl is chosen for its unique organic shape, making every necklace one of a kind.",
+    "features": ["South Sea Baroque Pearls", "18K Gold Chain", "Adjustable 42–48cm", "Handpicked Pearls"]
+  },
+  {
+    "id": 10,
+    "name": "Étoile Diamond Pendant",
+    "category": "Necklaces",
+    "price": 3400,
+    "image": "/10.avif",
+    "badge": "Exclusive",
+    "desc": "A five-pointed star pendant pavé-set with 0.6ct of VS clarity diamonds, suspended from a gossamer-thin platinum chain. Wear the night sky.",
+    "features": ["0.6ct Pavé Diamonds", "Platinum Chain", "Star Motif", "45cm Length"]
+  },
+  {
+    "id": 11,
+    "name": "Brume Aquamarine Necklace",
+    "category": "Necklaces",
+    "price": 1890,
+    "image": "/11.avif",
+    "badge": null,
+    "desc": "A translucent aquamarine drop, the color of shallow Caribbean waters, set in an open-bezel 18K white gold pendant. Serene and sophisticated.",
+    "features": ["Aquamarine 3.2ct", "Open Bezel Setting", "18K White Gold", "Adjustable Chain"]
+  },
+  {
+    "id": 12,
+    "name": "Miel Gold Choker",
+    "category": "Necklaces",
+    "price": 980,
+    "image": "/12.avif",
+    "badge": "Classic",
+    "desc": "A sleek 18K gold herringbone choker that hugs the neck with liquid-like fluidity. Minimalist perfection for the modern wardrobe.",
+    "features": ["18K Yellow Gold", "Herringbone Weave", "38cm Choker Length", "Polished Finish"]
+  },
+  {
+    "id": 13,
+    "name": "Jardin Floral Necklace",
+    "category": "Necklaces",
+    "price": 2650,
+    "image": "/13.avif",
+    "badge": "Popular",
+    "desc": "Hand-engraved floral motifs bloom across a statement 18K gold pendant. Each petal traced by master artisans in a century-old tradition of fine engraving.",
+    "features": ["18K Yellow Gold", "Hand Engraved", "Statement Pendant", "50cm Chain"]
+  },
+  {
+    "id": 14,
+    "name": "Nuit Sapphire Necklace",
+    "category": "Necklaces",
+    "price": 4200,
+    "image": "/14.avif",
+    "badge": "Luxury",
+    "desc": "A deep midnight-blue Ceylon sapphire suspended from a diamond-studded 18K white gold chain. Designed to command every room it enters.",
+    "features": ["Ceylon Sapphire 2.8ct", "Diamond-Set Chain", "18K White Gold", "GIA Certified"]
+  },
+  {
+    "id": 15,
+    "name": "Aube Pearl Drop Earrings",
+    "category": "Earrings",
+    "price": 1750,
+    "image": "/15.avif",
+    "badge": "New",
+    "desc": "Freshwater pearls of exceptional roundness dangle from delicate 18K gold hooks, finished with a single diamond accent that catches light beautifully.",
+    "features": ["Freshwater Pearls", "Diamond Accent", "18K Gold Hooks", "Comes in Velvet Box"]
+  },
+  {
+    "id": 16,
+    "name": "Éclat Diamond Studs",
+    "category": "Earrings",
+    "price": 2950,
+    "image": "/16.avif",
+    "badge": "Bestseller",
+    "desc": "Round brilliant diamond studs in platinum four-claw settings. The most essential piece in any fine jewelry collection — perfected.",
+    "features": ["0.5ct Each / 1ct Total", "Platinum Setting", "Four-Claw", "IGI Certified"]
+  },
+  {
+    "id": 17,
+    "name": "Feuille Emerald Drops",
+    "category": "Earrings",
+    "price": 3600,
+    "image": "/17.avif",
+    "badge": "Exclusive",
+    "desc": "Pear-shaped Colombian emeralds swing freely from a leaf-motif top set in 18K white gold with diamond trim. Elegant movement, extraordinary color.",
+    "features": ["Colombian Emeralds", "Pear Shape", "Diamond Trim", "18K White Gold"]
+  },
+  {
+    "id": 18,
+    "name": "Solstice Hoop Earrings",
+    "category": "Earrings",
+    "price": 1200,
+    "image": "/18.avif",
+    "badge": null,
+    "desc": "Oversized 18K gold hoops with a hammered sunburst texture. The irregular surface catches light from every angle for a warm, radiant glow.",
+    "features": ["18K Yellow Gold", "Hammered Texture", "55mm Diameter", "Lightweight"]
+  },
+  {
+    "id": 19,
+    "name": "Rosée Tourmaline Earrings",
+    "category": "Earrings",
+    "price": 2200,
+    "image": "/19.avif",
+    "badge": "Popular",
+    "desc": "Vivid pink tourmalines in cushion cuts, set in delicate rose gold clusters with white diamond halos. A burst of color and brilliance.",
+    "features": ["Pink Tourmalines", "Diamond Halo", "18K Rose Gold", "Cushion Cut"]
+  },
+  {
+    "id": 20,
+    "name": "Minuit Black Diamond Drops",
+    "category": "Earrings",
+    "price": 4800,
+    "image": "/20.avif",
+    "badge": "Luxury",
+    "desc": "Elongated black diamond drops in a tension-set 18K white gold frame. Dramatic, architectural, and unlike anything else in the room.",
+    "features": ["Black Diamonds", "Tension Setting", "18K White Gold", "Architectural Design"]
+  },
+  {
+    "id": 21,
+    "name": "Brindille Threader Earrings",
+    "category": "Earrings",
+    "price": 680,
+    "image": "/21.avif",
+    "badge": "Classic",
+    "desc": "Ultra-fine 18K gold threaders that glide through the ear for an effortless, barely-there look. Modern minimalism at its most refined.",
+    "features": ["18K Yellow Gold", "Threader Style", "12cm Thread Length", "Featherlight"]
+  },
+  {
+    "id": 22,
+    "name": "Opale Fire Stud Earrings",
+    "category": "Earrings",
+    "price": 1580,
+    "image": "/22.avif",
+    "badge": "New",
+    "desc": "Mexican fire opals ablaze with orange and red play-of-color, bezel-set in 14K gold. Each pair is entirely unique — no two opals tell the same story.",
+    "features": ["Mexican Fire Opal", "Bezel Setting", "14K Yellow Gold", "Each Pair Unique"]
+  },
+  {
+    "id": 23,
+    "name": "Rivière Tennis Bracelet",
+    "category": "Bracelets",
+    "price": 5800,
+    "image": "/23.avif",
+    "badge": "Luxury",
+    "desc": "A full rivière of oval-cut diamonds in a seamless platinum setting. Fluid, brilliant, and impossibly refined — the quintessential luxury bracelet.",
+    "features": ["Oval-Cut Diamonds", "4.2ct Total Weight", "Platinum", "Safety Clasp"]
+  },
+  {
+    "id": 24,
+    "name": "Liane Gold Bangle",
+    "category": "Bracelets",
+    "price": 1100,
+    "image": "/24.avif",
+    "badge": "Bestseller",
+    "desc": "A solid 18K gold bangle with a twisted vine texture — organic, architectural, and quietly luxurious. Stack it or wear it alone.",
+    "features": ["18K Yellow Gold", "Vine Texture", "Solid Construction", "Stackable"]
+  },
+  {
+    "id": 25,
+    "name": "Céleste Charm Bracelet",
+    "category": "Bracelets",
+    "price": 1950,
+    "image": "/25.avif",
+    "badge": "New",
+    "desc": "A curated collection of nine celestial charms — crescent moons, falling stars, and sunbursts — strung on a fine 18K gold chain. Your universe, worn on your wrist.",
+    "features": ["18K Yellow Gold", "9 Celestial Charms", "Extendable Chain", "Gift Packaged"]
+  },
+  {
+    "id": 26,
+    "name": "Pavé Cuff Bracelet",
+    "category": "Bracelets",
+    "price": 3900,
+    "image": "/26.avif",
+    "badge": "Exclusive",
+    "desc": "A wide 18K white gold cuff entirely paved with micro-set diamonds. Bold, blinding, and crafted for women who refuse to go unnoticed.",
+    "features": ["1.8ct Micro Pavé", "18K White Gold", "Wide Cuff Design", "IGI Certified"]
+  },
+  {
+    "id": 27,
+    "name": "Émail Enamel Bangle",
+    "category": "Bracelets",
+    "price": 870,
+    "image": "/27.avif",
+    "badge": "Popular",
+    "desc": "Deep forest-green enamel meets 18K gold in a sleek rigid bangle. A nod to heritage craftsmanship reimagined with a contemporary sensibility.",
+    "features": ["Forest Green Enamel", "18K Gold Frame", "Rigid Bangle", "Artisan Crafted"]
+  },
+  {
+    "id": 28,
+    "name": "Maille Chain Bracelet",
+    "category": "Bracelets",
+    "price": 760,
+    "image": "/28.avif",
+    "badge": null,
+    "desc": "A substantial 18K gold chain bracelet in a Byzantine weave — intricate, bold, and rooted in ancient goldsmithing tradition.",
+    "features": ["18K Yellow Gold", "Byzantine Weave", "19cm Length", "Lobster Clasp"]
+  },
+  {
+    "id": 29,
+    "name": "Étoile Diamond Bracelet",
+    "category": "Bracelets",
+    "price": 4500,
+    "image": "/29.avif",
+    "badge": "Limited",
+    "desc": "Five star-shaped diamond clusters linked by a platinum chain. An heirloom-quality piece that transitions from dawn to midnight with effortless grace.",
+    "features": ["5 Diamond Clusters", "2.5ct Total", "Platinum Chain", "Star Motif"]
+  },
+  {
+    "id": 30,
+    "name": "Aurore Rose Cuff",
+    "category": "Bracelets",
+    "price": 1380,
+    "image": "/30.avif",
+    "badge": "Classic",
+    "desc": "A softly hammered 14K rose gold open cuff that catches the light with a warm, burnished glow. Minimal form, maximum impact.",
+    "features": ["14K Rose Gold", "Hammered Finish", "Open Cuff", "Adjustable Fit"]
+  },
+  {
+    "id": 31,
+    "name": "Grenat Garnet Bracelet",
+    "category": "Bracelets",
+    "price": 2200,
+    "image": "/31.avif",
+    "badge": "New",
+    "desc": "Deep wine-red Mozambique garnets alternating with champagne diamonds on a fine 18K yellow gold bracelet. Richly colored, effortlessly luxurious.",
+    "features": ["Mozambique Garnets", "Champagne Diamonds", "18K Yellow Gold", "Alternating Design"]
+  },
+  {
+    "id": 32,
+    "name": "Saphir Bleu Bracelet",
+    "category": "Bracelets",
+    "price": 3100,
+    "image": "/32.avif",
+    "badge": "Popular",
+    "desc": "A row of oval Ceylon sapphires — each a different shade of blue — set in a flexible 18K white gold bracelet. Like wearing the sea.",
+    "features": ["Ceylon Sapphires", "Graduated Blues", "18K White Gold", "Flexible Setting"]
+  }
+]
